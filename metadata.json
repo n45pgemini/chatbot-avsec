@@ -1,0 +1,5 @@
+{
+  "name": "AVSEC BWX Chat",
+  "description": "Smart Assistant for AVSEC BWX App with Weather, Personnel, SOP, and Prohibited Items search.",
+  "requestFramePermissions": []
+}
